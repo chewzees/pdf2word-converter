@@ -6,29 +6,7 @@ Web app that converts PDF files into editable Microsoft Word (`.docx`) documents
 
 ## Screenshots
 
-### Home
-
-![Home](docs/screenshots/01-home.png)
-
-### Converter
-
 ![Converter](docs/screenshots/02-converter.png)
-
-### Dashboard
-
-![Dashboard](docs/screenshots/03-dashboard.png)
-
-### History
-
-![History](docs/screenshots/04-history.png)
-
-### Settings
-
-![Settings](docs/screenshots/05-settings.png)
-
-### Installer
-
-![Install](docs/screenshots/08-install.png)
 
 ## What you need
 
