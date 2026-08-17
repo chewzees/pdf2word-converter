@@ -1,0 +1,17 @@
+/vendor/
+/storage/uploads/*
+!/storage/uploads/.htaccess
+!/storage/uploads/.gitkeep
+/storage/converted/*
+!/storage/converted/.htaccess
+!/storage/converted/.gitkeep
+/storage/temp/*
+!/storage/temp/.htaccess
+!/storage/temp/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+composer.lock
+.env
+.DS_Store
+Thumbs.db
+*.log
